@@ -23,7 +23,8 @@
   body {
     margin: 0; background: var(--bg); color: var(--fg);
     font-family: Cairo, system-ui, -apple-system, "Segoe UI", sans-serif;
-    padding-bottom: 132px;
+    /* ارتفاع الشريط السفلي بيتظبط بالجافاسكريبت (fitBottom) — ده احتياطي قبل ما يشتغل */
+    padding-bottom: 232px;
   }
   header {
     position: sticky; top: 0; z-index: 5; background: var(--card);
@@ -275,7 +276,19 @@
           : "";
     $send.disabled = !!missing;
     if ($why) $why.textContent = missing;
+    fitBottom();
   }
+
+  // الشريط السفلي ثابت فوق الصفحة، فلازم نسيب تحته مساحة بارتفاعه بالظبط.
+  // قبل كده كان في مساحة 132px والشريط نفسه 205px، فآخر صنف (وأكتر على الموبايل
+  // اللي فيه شريط إيماءات) كان بيفضل مستخبي ورا الشريط ومش بيتشاف خالص.
+  function fitBottom() {
+    if (!$bar || $bar.hidden) return;
+    document.body.style.paddingBottom = ($bar.offsetHeight + 16) + "px";
+  }
+  window.addEventListener("resize", fitBottom);
+  window.addEventListener("orientationchange", fitBottom);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitBottom);
 
   /** A phone he can actually be called on: digits only, at least 8 of them. */
   function goodPhone(v) {
