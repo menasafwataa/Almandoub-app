@@ -188,7 +188,7 @@
       var c = String(i.category || "").trim();
       if (c && out.indexOf(c) < 0) out.push(c);
     });
-    return out;
+    return out.sort(function (a, b) { return a.localeCompare(b, "ar"); });
   }
 
   function renderChips() {
@@ -335,7 +335,11 @@
       if (!res || !res.ok) { badLink(); return; }
       shop = res.company || "المندوب";
       $shop.textContent = shop;
-      items = res.items || [];
+      // الترتيب أبجدي عربي على الجهاز: القاعدة بترجع الأصناف بترتيب القسم، واللي بيشوفه
+      // العميل لازم يبقى أبجدي. localeCompare('ar') بيحط أ/إ/آ/ا مع بعض وة/ه مع بعض.
+      items = (res.items || []).slice().sort(function (a, b) {
+        return String(a.name || "").localeCompare(String(b.name || ""), "ar");
+      });
       paint();
     }).catch(function () { badLink(); });
   }
