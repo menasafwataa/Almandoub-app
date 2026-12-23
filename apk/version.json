@@ -1,8 +1,9 @@
 {
-  "versionCode": 239,
-  "versionName": "1.9.239",
-  "sha256": "5f893b6efe5c8668f78414a34cfde9b1392cc2b9ee1d559957f1673a179b5260",
+  "versionCode": 240,
+  "versionName": "1.9.240",
+  "sha256": "a829a66e5d8db739cfff6e639c3ca497d3bf58b0194066df7863cdb2d63af06e",
   "size": 9628944,
-  "commit": "0090e57",
-  "builtAt": "2026-12-23T12:14:00+02:00"
+  "commit": "ac52a44",
+  "bundle": "index-DlrrS8p2.js",
+  "builtAt": "2026-12-23T12:23:00+02:00"
 }
