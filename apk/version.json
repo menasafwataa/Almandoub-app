@@ -1,9 +1,9 @@
 {
-  "versionCode": 240,
-  "versionName": "1.9.240",
-  "sha256": "a829a66e5d8db739cfff6e639c3ca497d3bf58b0194066df7863cdb2d63af06e",
-  "size": 9628944,
-  "commit": "ac52a44",
-  "bundle": "index-DlrrS8p2.js",
-  "builtAt": "2026-12-23T12:23:00+02:00"
+  "versionCode": 243,
+  "versionName": "1.9.243",
+  "sha256": "be3a0409b6a1ec97026e9e2a749cb309c91ad620e4bd5cdb17b75a674de4804c",
+  "size": 9632953,
+  "commit": "a09b844",
+  "bundle": "index-CHJLc9a_.js",
+  "builtAt": "2026-12-23T14:16:00+02:00"
 }
