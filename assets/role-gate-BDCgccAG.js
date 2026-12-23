@@ -1,0 +1,1 @@
+import{$i as e,H as t,W as n}from"./index-oYKiB4Jf.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?t(n(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
