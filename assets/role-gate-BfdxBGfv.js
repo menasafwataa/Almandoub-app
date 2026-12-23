@@ -1,1 +1,0 @@
-import{ba as e,ha as t,va as n}from"./index-BX6X6Eg4.js";function r(e){return t(e)}function i(t,i){let a=r(t);return a?n(e(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
