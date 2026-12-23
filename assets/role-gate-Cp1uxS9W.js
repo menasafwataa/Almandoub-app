@@ -1,0 +1,1 @@
+import{ha as e,pa as t,ua as n}from"./index-Cq_VG36G.js";function r(e){return n(e)}function i(n,i){let a=r(n);return a?t(e(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
