@@ -1,1 +1,0 @@
-import{t as e}from"./vendor-react-ATEcfL8W.js";var t=e(),n=12;function r({label:e,value:n,valueClass:r=``}){return(0,t.jsxs)(`div`,{className:`flex justify-between`,children:[(0,t.jsx)(`span`,{className:`text-muted-foreground`,children:e}),(0,t.jsx)(`span`,{className:`font-semibold ${r}`,children:n})]})}export{n,r as t};

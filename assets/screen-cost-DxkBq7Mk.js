@@ -1,2 +1,0 @@
-var e=`screen-cost-v1`;function t(){try{return typeof localStorage<`u`?localStorage:null}catch{return null}}function n(){try{let n=t()?.getItem(e),r=n?JSON.parse(n):[];return Array.isArray(r)?r:[]}catch{return[]}}function r(r,i){let a=t();if(a)try{let t=[...n(),{at:Date.now(),screen:r,text:i.slice(0,400)}].slice(-60);a.setItem(e,JSON.stringify(t))}catch{}}function i(){return n().map(e=>`${new Date(e.at).toLocaleTimeString(`en-GB`)} · ${e.screen} · ${e.text}`).join(`
-`)}export{n,i as r,r as t};
