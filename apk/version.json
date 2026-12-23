@@ -1,6 +1,8 @@
 {
-  "versionCode": 237,
-  "versionName": "1.9.237",
-  "sha256": "fd8c81466b5b2cba69dbb8c2ecf3f88442aabf9e5c8f4b598026bb239da5b412",
-  "size": 11601230
+  "versionCode": 239,
+  "versionName": "1.9.239",
+  "sha256": "5f893b6efe5c8668f78414a34cfde9b1392cc2b9ee1d559957f1673a179b5260",
+  "size": 9628944,
+  "commit": "0090e57",
+  "builtAt": "2026-12-23T12:14:00+02:00"
 }
