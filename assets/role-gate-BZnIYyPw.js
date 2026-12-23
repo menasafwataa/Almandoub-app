@@ -1,1 +1,0 @@
-import{da as e,ga as t,ma as n}from"./index-CgLMM_jq.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?n(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
