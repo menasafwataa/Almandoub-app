@@ -1,0 +1,1 @@
+import{ca as e,da as t,pa as n}from"./index-DJ_KZ9QD.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?t(n(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
