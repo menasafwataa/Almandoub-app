@@ -1,0 +1,1 @@
+import{Sa as e,wa as t,ya as n}from"./index-cyJLapo4.js";function r(e){return n(e)}function i(n,i){let a=r(n);return a?e(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
