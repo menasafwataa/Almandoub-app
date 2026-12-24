@@ -1,0 +1,1 @@
+async function e(e,t=150){if(e.length===0)return;let n;try{await Promise.race([Promise.allSettled(e).then(()=>void 0),new Promise(e=>{n=setTimeout(e,t)})])}finally{n&&clearTimeout(n)}}export{e as t};

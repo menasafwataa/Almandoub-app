@@ -1,0 +1,1 @@
+import{i as e}from"./rep-scope-DdoUyLuB.js";import{B as t,R as n}from"./index-DEwTlqkW.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?n(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
