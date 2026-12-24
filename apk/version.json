@@ -1,9 +1,9 @@
 {
-  "versionCode": 244,
-  "versionName": "1.9.244",
-  "sha256": "7afd3520bed4bc3c7e2b7895434ea2414ef27433fe314d42ecf7ada39c25759d",
-  "size": 9632953,
-  "commit": "e90eb68",
-  "bundle": "index-BCv3gDvs.js",
-  "builtAt": "2026-12-23T14:45:00+02:00"
+  "versionCode": 271,
+  "versionName": "1.9.271",
+  "sha256": "3ed36ffec74933999b1c46c4de3c42f47b9e31c8a2025576f9a1d583ca5c1d67",
+  "size": 13232386,
+  "commit": "26fa3157",
+  "bundle": "index-CLPEj8--.js",
+  "builtAt": "2026-12-25T00:16:47+02:00"
 }
