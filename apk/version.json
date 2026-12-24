@@ -1,9 +1,9 @@
 {
-  "versionCode": 275,
-  "versionName": "1.9.275",
-  "sha256": "aed9961bdae6aa01232796a9b9e506c31fcb61ec48f035b2372da4b2812d1a43",
+  "versionCode": 276,
+  "versionName": "1.9.276",
+  "sha256": "9122d48dd52cb54b85821d7d2718ddcef10b1efd93046fcf12696f5bacbaf576",
   "size": 13232479,
-  "commit": "b8644029",
-  "bundle": "index-D-PwHK7_.js",
-  "builtAt": "2026-12-25T01:38:00+02:00"
+  "commit": "1745190f",
+  "bundle": "index-DnzecsAH.js",
+  "builtAt": "2026-12-25T01:56:00+02:00"
 }
