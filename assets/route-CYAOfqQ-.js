@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-COR_GwWG.js";var t=e;export{t as errorComponent};
