@@ -1,0 +1,1 @@
+function e(e,t=`مندوب`){return String(e?.display_name??``).trim()||String(e?.rep_code??``).trim()||t}export{e as t};
