@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-DBuRaovd.js";var t=e;export{t as errorComponent};
