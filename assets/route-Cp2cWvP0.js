@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-CPm0Zhiz.js";var t=e;export{t as errorComponent};
