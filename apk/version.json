@@ -1,9 +1,9 @@
 {
-  "versionCode": 272,
-  "versionName": "1.9.272",
-  "sha256": "7b3a8f00acfc02b90e66d5adbea2d3292725d487519cbcb4ca2784a4902bf0ec",
+  "versionCode": 273,
+  "versionName": "1.9.273",
+  "sha256": "39a41dc5b210921f9eab17d942610974ee861a3375bd9680971219cd7c56bdfd",
   "size": 13232386,
-  "commit": "922ddbbf",
-  "bundle": "index-CnS3NmI7.js",
-  "builtAt": "2026-12-25T00:38:45+02:00"
+  "commit": "ed1e7828",
+  "bundle": "index-BKFzwdCg.js",
+  "builtAt": "2026-12-25T01:02:00+02:00"
 }
