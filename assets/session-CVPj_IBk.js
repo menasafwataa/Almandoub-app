@@ -1,0 +1,1 @@
+import{n as e}from"./client-D7XIrwcU.js";import{M as t,o as n}from"./auth-session-Ba21-J4W.js";import{p as r}from"./offline-cache-BjoZqQzI.js";async function i(){let i=n();if(i)return i;try{let n=(await t(e.auth.getSession(),2500))?.data.session?.user.id;if(n)return n}catch{}return r()}export{i as t};
