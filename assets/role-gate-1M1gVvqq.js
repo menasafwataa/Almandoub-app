@@ -1,0 +1,1 @@
+import{Sa as e,_a as t,ba as n}from"./index-DQuPJRBP.js";function r(e){return t(e)}function i(t,i){let a=r(t);return a?n(e(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
