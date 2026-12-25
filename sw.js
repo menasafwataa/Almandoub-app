@@ -8,7 +8,7 @@
  *
  * Supabase API and auth requests are never intercepted.
  */
-const VERSION = "mandoub-1798191454806";
+const VERSION = "mandoub-1798192562321";
 /**
  * كاش لكل بناء: `runtime-mandoub-v2-<build>` (٢٠ ديسمبر ٢٠٢٦).
  *
