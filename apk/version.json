@@ -1,9 +1,9 @@
 {
-  "versionCode": 287,
-  "versionName": "1.9.287",
-  "sha256": "705ed5ed8fb325d8e29b2730745f3f2d7d62408c538e06b1ddd25fcccb0a85aa",
+  "versionCode": 288,
+  "versionName": "1.9.288",
+  "sha256": "e2e22985c5341397bcc789c928aaa62eba7b06a891100c318b35c53a4f19932e",
   "size": 13236575,
-  "commit": "a4f4b3ce",
-  "bundle": "index-fE6L8zxH.js",
-  "builtAt": "2026-12-25T05:00:00+02:00"
+  "commit": "51c8de9c",
+  "bundle": "index-xyXSbaau.js",
+  "builtAt": "2026-12-25T05:16:00+02:00"
 }
