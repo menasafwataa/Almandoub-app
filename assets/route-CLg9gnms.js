@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-Dwrt5knq.js";var t=e;export{t as errorComponent};

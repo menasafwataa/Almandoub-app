@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-gEAt2_qb.js";var t=e;export{t as errorComponent};
