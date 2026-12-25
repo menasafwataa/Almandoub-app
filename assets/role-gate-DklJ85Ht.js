@@ -1,0 +1,1 @@
+import{Ai as e,Pi as t,wi as n}from"./data-DPB85zAG.js";function r(e){return n(e)}function i(n,i){let a=r(n);return a?e(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
