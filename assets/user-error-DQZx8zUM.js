@@ -1,0 +1,1 @@
+import{tt as e}from"./local-only-92-QTpH0.js";function t(t,n){return e(t,n)}export{t};
