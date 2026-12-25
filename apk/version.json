@@ -1,9 +1,8 @@
 {
-  "versionCode": 290,
-  "versionName": "1.9.290",
-  "sha256": "9c10149adeec574c7869061ff13d8a00f465a8323207174bd39296a272cf791b",
-  "size": 13236664,
-  "commit": "df1b5e22",
-  "bundle": "index-CjNuF-w4.js",
-  "builtAt": "2026-12-25T06:33:00+02:00"
+  "version": "1.9.292",
+  "versionCode": 292,
+  "url": "https://menasafwataa.github.io/Warsha/apk/mandoub-1.9.292-vc292.apk",
+  "sha256": "8ef9f0391b0fb4cc8e64ef573a54e497af8a2824d6aba053dbebcbf00a777c51",
+  "size": 13240677,
+  "builtAt": "2026-12-25T04:59:00Z"
 }
