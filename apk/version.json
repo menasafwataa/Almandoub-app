@@ -1,9 +1,9 @@
 {
-  "versionCode": 282,
-  "versionName": "1.9.282",
-  "sha256": "210d7f17049520173469315f0890c471be20209336cc8e89a013b587d9261b89",
+  "versionCode": 283,
+  "versionName": "1.9.283",
+  "sha256": "9dc25aa1d2b20a017380a756c3c6a5836c2d8986f378664048cc219f47f78453",
   "size": 13236575,
-  "commit": "12dd6295",
-  "bundle": "index-BtpAoX0X.js",
-  "builtAt": "2026-12-25T03:20:00+02:00"
+  "commit": "f0016b2b",
+  "bundle": "index-1DKi3Tr_.js",
+  "builtAt": "2026-12-25T03:31:00+02:00"
 }
