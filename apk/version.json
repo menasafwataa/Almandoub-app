@@ -1,8 +1,8 @@
 {
-  "version": "1.9.300",
-  "versionCode": 300,
+  "version": "1.9.305",
+  "versionCode": 305,
   "apk": "mandoub.apk",
-  "sha256": "deb524a122275a187d1004f4c58e80ed808d6321bd14808dc7a1e466ffe670b2",
-  "size": 13240583,
-  "builtAt": "2026-12-25T06:42:00Z"
+  "sha256": "edc37c01def28b72563a66ba324938aae5c56859f6b520630d737d3dc7efc416",
+  "size": 13235851,
+  "builtAt": "2026-12-25T08:25:00Z"
 }
