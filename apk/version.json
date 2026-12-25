@@ -1,9 +1,9 @@
 {
-  "version": "1.9.303",
-  "versionCode": 303,
-  "url": "https://menasafwataa.github.io/Almandoub-app/apk/mandoub-1.9.303-vc303.apk",
-  "sha256": "2d5f7c3a3498546f67186b2500f42dcb9fab03335c9d988715228aa578082f38",
-  "size": 13240583,
-  "builtAt": "2026-12-25T07:41:00Z",
+  "version": "1.9.304",
+  "versionCode": 304,
+  "url": "https://menasafwataa.github.io/Almandoub-app/apk/mandoub-1.9.304-vc304.apk",
+  "sha256": "8e3373ffe10195368a3043488e20b5db85c0c93952d49d20681a7a1c900776fb",
+  "size": 13235851,
+  "builtAt": "2026-12-25T07:59:00Z",
   "apk": "mandoub.apk"
 }
