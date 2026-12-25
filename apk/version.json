@@ -1,9 +1,9 @@
 {
-  "versionCode": 283,
-  "versionName": "1.9.283",
-  "sha256": "9dc25aa1d2b20a017380a756c3c6a5836c2d8986f378664048cc219f47f78453",
+  "versionCode": 284,
+  "versionName": "1.9.284",
+  "sha256": "6642250189b6339210bdf34f95f4160a872ec862438bea8c3cdcc33dbfdaa30d",
   "size": 13236575,
-  "commit": "f0016b2b",
-  "bundle": "index-1DKi3Tr_.js",
-  "builtAt": "2026-12-25T03:31:00+02:00"
+  "commit": "f9944143",
+  "bundle": "index-CRv6WgR0.js",
+  "builtAt": "2026-12-25T03:49:00+02:00"
 }
