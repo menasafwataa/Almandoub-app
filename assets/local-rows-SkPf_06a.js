@@ -1,1 +1,0 @@
-import{t as e}from"./useQuery-5vfG5OWy.js";import{mr as t}from"./data-8JHchUF0.js";function n(n,r){return e({queryKey:[`local-rows`,n],queryFn:async()=>await t(n),enabled:r,staleTime:5e3,retry:!1,networkMode:`always`})}export{n as t};
