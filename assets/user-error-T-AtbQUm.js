@@ -1,0 +1,1 @@
+import{tt as e}from"./local-only-DLCpcQOw.js";function t(t,n){return e(t,n)}export{t};
