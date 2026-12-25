@@ -1,9 +1,9 @@
 {
-  "versionCode": 288,
-  "versionName": "1.9.288",
-  "sha256": "e2e22985c5341397bcc789c928aaa62eba7b06a891100c318b35c53a4f19932e",
+  "versionCode": 289,
+  "versionName": "1.9.289",
+  "sha256": "0aa76a0ebd40db70a42effe26d19c36ff81488b4ffa47f08a9d35e18811c9cf0",
   "size": 13236575,
-  "commit": "51c8de9c",
-  "bundle": "index-xyXSbaau.js",
-  "builtAt": "2026-12-25T05:16:00+02:00"
+  "commit": "04be7038",
+  "bundle": "index-BAwG-69u.js",
+  "builtAt": "2026-12-25T05:38:00+02:00"
 }
