@@ -1,0 +1,1 @@
+import{Ei as e,Ii as t,Mi as n}from"./data-ClPPAAdg.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?n(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
