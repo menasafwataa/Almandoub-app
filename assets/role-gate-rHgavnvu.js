@@ -1,0 +1,1 @@
+import{Di as e,Li as t,Ni as n}from"./data-D118JLdK.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?n(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};

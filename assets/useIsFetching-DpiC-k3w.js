@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{i as t}from"./vendor-react-COSAsbJq.js";import{k as n,m as r}from"./party-search-fj-1ig9G.js";var i=e(t(),1);function a(e,t){let a=n(t),o=a.getQueryCache();return i.useSyncExternalStore(i.useCallback(e=>r(e=>o.subscribe(e),e),[o]),()=>a.isFetching(e),()=>a.isFetching(e))}export{a as t};
