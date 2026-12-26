@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-CMvAU_zC.js";var t=e;export{t as errorComponent};
