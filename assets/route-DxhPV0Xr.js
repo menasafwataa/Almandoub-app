@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-B5coPi2B.js";var t=e;export{t as errorComponent};
