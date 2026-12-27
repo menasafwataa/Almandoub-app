@@ -1,1 +1,0 @@
-import{pn as e}from"./offline-cache-BBme62o8.js";function t(t,n){return e(t,n)}export{t};
