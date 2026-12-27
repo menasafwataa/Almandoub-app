@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-BSJ51h3I.js";var t=e;export{t as errorComponent};
