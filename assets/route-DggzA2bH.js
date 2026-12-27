@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-CF5h1_ey.js";var t=e;export{t as errorComponent};
