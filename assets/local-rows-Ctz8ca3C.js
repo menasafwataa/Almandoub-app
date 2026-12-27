@@ -1,0 +1,1 @@
+import{a as e}from"./party-search-C7s-U2Md.js";import{Or as t}from"./data-B8O11B7j.js";function n(n,r){return e({queryKey:[`local-rows`,n],queryFn:async()=>await t(n),enabled:r,staleTime:5e3,retry:!1,networkMode:`always`})}export{n as t};

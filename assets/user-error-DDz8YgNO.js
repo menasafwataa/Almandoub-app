@@ -1,0 +1,1 @@
+import{mn as e}from"./offline-cache-6pwYzH9w.js";function t(t,n){return e(t,n)}export{t};
