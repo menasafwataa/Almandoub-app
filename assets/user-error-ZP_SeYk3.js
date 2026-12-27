@@ -1,1 +1,0 @@
-import{an as e}from"./offline-cache-TYmIKbWa.js";function t(t,n){return e(t,n)}export{t};

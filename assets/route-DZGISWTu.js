@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-BD-lb2ed.js";var t=e;export{t as errorComponent};

@@ -1,1 +1,0 @@
-import{on as e}from"./offline-cache-Br8TVh2h.js";function t(t,n){return e(t,n)}export{t};

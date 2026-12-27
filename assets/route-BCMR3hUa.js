@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-Dmk8Mazp.js";var t=e;export{t as errorComponent};
