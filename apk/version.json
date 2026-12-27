@@ -1,11 +1,11 @@
 {
-  "version": "1.9.397",
-  "versionCode": 397,
-  "build": "vc397",
-  "sha256": "8cc27827c504aebbfa244a29d79b754179a2f7d70832b2f82f7be87ea701c41c",
-  "size": 11360279,
+  "version": "1.9.398",
+  "versionCode": 398,
+  "build": "vc398",
+  "sha256": "2e1027ad2f26b4b63b978fa1b34844214870fb8f353169c925cfbc1053a65b65",
+  "size": 11364472,
   "apk": "apk/mandoub.apk",
   "branch": "gh-pages",
-  "commit": "ef2c2ef52598e0c0e682098c659d5c5de2cfc0c0",
-  "releasedAt": "2026-12-27T03:23:24Z"
+  "commit": "79e5c242fd2da86ac0b08870abfc6e8c19f500cb",
+  "releasedAt": "2026-12-27T07:26:09Z"
 }
