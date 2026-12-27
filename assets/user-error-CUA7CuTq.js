@@ -1,1 +1,0 @@
-import{mn as e}from"./offline-cache-BDVQLt41.js";function t(t,n){return e(t,n)}export{t};
