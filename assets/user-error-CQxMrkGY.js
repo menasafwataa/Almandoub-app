@@ -1,0 +1,1 @@
+import{mn as e}from"./offline-cache-CTfH80Mk.js";function t(t,n){return e(t,n)}export{t};
