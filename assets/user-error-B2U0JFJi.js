@@ -1,1 +1,0 @@
-import{hn as e}from"./offline-cache-BeGheG3c.js";function t(t,n){return e(t,n)}export{t};
