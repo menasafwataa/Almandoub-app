@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-Ba32DrIx.js";var t=e;export{t as errorComponent};
