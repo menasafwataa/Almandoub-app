@@ -1,0 +1,1 @@
+var e=e=>`wseq:v1:${e}`;function t(t){if(!t||typeof localStorage>`u`)return 0;try{let n=localStorage.getItem(e(t)),r=Number(n??0);return Number.isFinite(r)&&r>0?r:0}catch{return 0}}function n(n){if(!(!n||typeof localStorage>`u`))try{localStorage.setItem(e(n),String(t(n)+1))}catch{}}export{t as n,n as t};
