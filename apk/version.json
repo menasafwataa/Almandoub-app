@@ -1,11 +1,11 @@
 {
   "version": "1.9.410",
   "versionCode": 410,
-  "build": "vc409",
+  "build": "vc410",
   "sha256": "570f5b23c4723cee6e6b8d478f37fca01f4e3cf31d413bad1d9e9f92489c4b9b",
   "size": 11323641,
-  "apk": "mandoub-1.9.410.apk",
-  "branch": "gh-pages",
-  "commit": "b25dc5b8",
-  "releasedAt": "2026-12-28T02:27:40Z"
+  "apk": "apk/mandoub-1.9.410.apk",
+  "branch": "perf/invoice-open-memory",
+  "commit": "1786fd3d",
+  "releasedAt": "2026-12-28T00:44:31Z"
 }
