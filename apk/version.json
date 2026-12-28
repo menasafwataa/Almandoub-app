@@ -1,11 +1,11 @@
 {
-  "version": "1.9.410",
-  "versionCode": 410,
-  "build": "vc410",
-  "sha256": "570f5b23c4723cee6e6b8d478f37fca01f4e3cf31d413bad1d9e9f92489c4b9b",
+  "version": "1.9.411",
+  "versionCode": 411,
+  "build": "vc411",
+  "sha256": "645147120853fb19ef7c3127b634402195d21ab8c3a73272fb62b15e338cee1c",
   "size": 11323641,
-  "apk": "apk/mandoub-1.9.410.apk",
+  "apk": "apk/mandoub-1.9.411.apk",
   "branch": "perf/invoice-open-memory",
-  "commit": "1786fd3d",
-  "releasedAt": "2026-12-28T00:44:31Z"
+  "commit": "6077df21",
+  "releasedAt": "2026-12-28T01:00:59Z"
 }
