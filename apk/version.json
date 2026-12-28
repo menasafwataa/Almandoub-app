@@ -1,11 +1,12 @@
 {
   "version": "1.9.416",
-  "versionCode": 416,
+  "versionCode": 417,
   "build": "vc416",
   "sha256": "c41a97f83231b514e3bac95ee085ac90d7e77bd4a4804f5649ca6d75ac90f10d",
   "size": 11394505,
   "apk": "apk/mandoub-1.9.416.apk",
   "branch": "main",
   "commit": "a18702dd",
-  "releasedAt": "2026-12-28T16:29:00Z"
+  "releasedAt": "2026-12-28T16:29:00Z",
+  "versionName": "1.9.417"
 }
