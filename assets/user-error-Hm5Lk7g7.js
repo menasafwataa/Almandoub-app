@@ -1,1 +1,0 @@
-import{Nn as e}from"./offline-cache-2laRM7AY.js";function t(t,n){return e(t,n)}export{t};
