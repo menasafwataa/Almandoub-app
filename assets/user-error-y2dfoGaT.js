@@ -1,1 +1,0 @@
-import{Pn as e}from"./offline-cache-qLGYC-DL.js";function t(t,n){return e(t,n)}export{t};
