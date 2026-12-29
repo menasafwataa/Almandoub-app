@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-Da8F_ZIB.js";var t=e;export{t as errorComponent};
