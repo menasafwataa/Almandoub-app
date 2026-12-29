@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-BLO_-7dd.js";var t=e;export{t as errorComponent};
