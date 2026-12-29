@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-BfG4op_Z.js";var t=e;export{t as errorComponent};
