@@ -157,6 +157,13 @@
     $bar.hidden = true;
   }
 
+  // السيرفر واقع ≠ اللينك غلط (٢٩ ديسمبر ٢٠٢٦): لما الاتصال بالسيرفر بيفشل، الصفحة كانت بتقول
+  // «اللينك مش صحيح» — والمندوب يفتكر التوكن باظ ويرجع يبعت لينك جديد وهو سليم.
+  function offline() {
+    $app.innerHTML = '<div class="center">مش قادرين نوصل للشركة دلوقتي.<br><span class="hint">جرّب تفتح اللينك تاني بعد شوية — اللينك نفسه سليم.</span></div>';
+    $bar.hidden = true;
+  }
+
   function paint() {
     if (!items.length) {
       $app.innerHTML = '<div class="center">الشركة لسه مضافتش أصناف.</div>';
@@ -341,7 +348,7 @@
         return String(a.name || "").localeCompare(String(b.name || ""), "ar");
       });
       paint();
-    }).catch(function () { badLink(); });
+    }).catch(function () { offline(); });
   }
 </script>
 </body>
