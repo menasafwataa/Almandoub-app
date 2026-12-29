@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-CBEl-pp8.js";var t=e;export{t as errorComponent};

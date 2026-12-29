@@ -1,0 +1,1 @@
+import{Fn as e}from"./offline-cache-wS22kx3s.js";function t(t,n){return e(t,n)}export{t};
