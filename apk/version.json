@@ -1,11 +1,11 @@
 {
-  "version": "1.9.434",
-  "versionCode": 434,
-  "build": "2026-12-29T10:08:00Z",
-  "sha256": "a9894c88984bf0bc685bedcf561b7f66de2891f611e74deea81c45d4405b5bfb",
-  "size": 11427628,
+  "version": "1.9.437",
+  "versionCode": 437,
+  "build": "2026-12-29T10:26:00Z",
+  "sha256": "9f7d42b44e232b5bf79dd3104d6b0c78413d6de581fdfc91d4680670e8cdc252",
+  "size": 11431724,
   "apk": "apk/mandoub.apk",
   "branch": "main",
-  "commit": "1254bf0b",
-  "releasedAt": "2026-12-29T10:18:00Z"
+  "commit": "9590b3f1",
+  "releasedAt": "2026-12-29T10:34:00Z"
 }
