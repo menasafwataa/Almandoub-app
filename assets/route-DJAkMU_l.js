@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-DtD2HebJ.js";var t=e;export{t as errorComponent};
