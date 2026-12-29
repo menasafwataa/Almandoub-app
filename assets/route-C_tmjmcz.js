@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-DlB8MkDs.js";var t=e;export{t as errorComponent};
