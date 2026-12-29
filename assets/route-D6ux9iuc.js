@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-Dvx_ggvp.js";var t=e;export{t as errorComponent};

@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-Bqcp_Laz.js";var t=e;export{t as errorComponent};
