@@ -1,0 +1,1 @@
+import{Pn as e}from"./offline-cache-D45iukd1.js";function t(t,n){return e(t,n)}export{t};

@@ -1,1 +1,0 @@
-import{Ji as e,aa as t,ta as n}from"./data-zoJE2CQN.js";function r(t){return e(t)}function i(e,i){let a=r(e);return a?n(t(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
