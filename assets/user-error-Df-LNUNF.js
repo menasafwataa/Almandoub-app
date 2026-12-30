@@ -1,1 +1,0 @@
-import{Fn as e}from"./offline-cache-Bw5s_8HZ.js";function t(t,n){return e(t,n)}export{t};
