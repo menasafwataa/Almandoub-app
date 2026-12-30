@@ -1,0 +1,1 @@
+import{Fn as e}from"./offline-cache-DOnDyaKR.js";function t(t,n){return e(t,n)}export{t};
