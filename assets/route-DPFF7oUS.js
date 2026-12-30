@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-BamsAbs1.js";var t=e;export{t as errorComponent};
