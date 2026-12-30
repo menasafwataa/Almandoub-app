@@ -1,0 +1,1 @@
+import{t as e}from"./RouteError-BK52-lHk.js";var t=e;export{t as errorComponent};
