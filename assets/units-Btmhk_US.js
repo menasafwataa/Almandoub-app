@@ -1,0 +1,1 @@
+function e(e){let t=e?.unit;return(typeof t==`string`?t.trim():t==null?``:String(t).trim())||`قطعة`}function t(e){let t=e?.unit,n=typeof t==`string`?t.trim():``;return n?` ${n}`:``}export{t as n,e as t};
