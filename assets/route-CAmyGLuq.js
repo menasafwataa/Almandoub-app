@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-DNYMp4dE.js";var t=e;export{t as errorComponent};
