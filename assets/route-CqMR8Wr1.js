@@ -1,1 +1,0 @@
-import{t as e}from"./RouteError-COs0E-c_.js";var t=e;export{t as errorComponent};

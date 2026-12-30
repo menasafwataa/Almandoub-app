@@ -1,1 +1,0 @@
-import{Fn as e}from"./offline-cache-Cy_G0deu.js";function t(t,n){return e(t,n)}export{t};
