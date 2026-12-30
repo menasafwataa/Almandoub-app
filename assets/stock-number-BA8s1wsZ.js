@@ -1,0 +1,1 @@
+function e(e,t){return t.size===0?e:e.map(e=>t.has(e.id)?{...e,qty:t.get(e.id)}:e)}export{e as t};
