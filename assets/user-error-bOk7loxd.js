@@ -1,1 +1,0 @@
-import{Fn as e}from"./offline-cache-mmM_Zb1N.js";function t(t,n){return e(t,n)}export{t};

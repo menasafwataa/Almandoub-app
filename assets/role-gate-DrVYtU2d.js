@@ -1,1 +1,0 @@
-import{la as e,na as t,pa as n}from"./data-CEDXBzK4.js";function r(e){return t(e)}function i(t,i){let a=r(t);return a?e(n(a))[i]===!0:!1}var a=`manageCompany`;export{i as n,a as t};
