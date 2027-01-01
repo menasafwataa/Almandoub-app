@@ -1,1 +1,0 @@
-function e(e,t,n=50){return Math.min(t,e+n)}function t(e,t,n=50){return e.length<=t?e:e.slice(0,Math.max(n,t))}function n(e,t){return e>t}export{e as n,t as r,n as t};

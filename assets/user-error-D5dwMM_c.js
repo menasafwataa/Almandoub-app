@@ -1,1 +1,0 @@
-import{Fn as e}from"./offline-cache-D3mto6V1.js";function t(t,n){return e(t,n)}export{t};
